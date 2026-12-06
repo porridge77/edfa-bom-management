@@ -55,7 +55,7 @@ onMounted(load)
 <template>
   <div class="min-h-screen">
     <aside class="bg-slate-900 px-4 py-5 text-slate-200 lg:fixed lg:inset-y-0 lg:left-0 lg:flex lg:w-60 lg:flex-col lg:px-5 lg:py-8 print:hidden">
-      <div class="flex items-center gap-3 px-2"><span class="flex size-11 shrink-0 items-center justify-center rounded-xl bg-orange-500 text-white shadow-lg shadow-orange-950/20"><Atom :size="27" :stroke-width="1.7" aria-hidden="true" /></span><div><p class="text-lg font-semibold tracking-wide text-white">澄光光电</p><p class="mt-0.5 text-[8px] font-medium tracking-[0.18em] text-slate-400">EDFA MANUFACTURING</p></div></div>
+      <div class="flex items-center gap-3 px-2"><span class="flex size-11 shrink-0 items-center justify-center rounded-xl bg-orange-500 text-white shadow-lg shadow-orange-950/20"><Atom :size="27" :stroke-width="1.7" aria-hidden="true" /></span><div><p class="text-lg font-semibold tracking-wide text-white">A-NET</p><p class="mt-0.5 text-[8px] font-medium tracking-[0.18em] text-slate-400">EDFA MANUFACTURING</p></div></div>
       <p class="mt-9 mb-4 hidden px-3 text-[10px] tracking-wider text-slate-500 lg:block">制造协同 / BOM 管理</p>
       <nav class="mt-5 flex gap-1 overflow-x-auto pb-1 lg:mt-0 lg:block lg:space-y-1.5 lg:overflow-visible" aria-label="主导航">
         <button v-for="nav in navs" :key="nav.id" type="button" class="flex shrink-0 cursor-pointer items-center gap-3 rounded-lg px-3.5 py-3 text-xs whitespace-nowrap outline-none transition focus-visible:ring-2 focus-visible:ring-orange-300 lg:w-full lg:text-[13px]" :class="page === nav.id ? 'bg-slate-700/70 text-white ring-1 ring-white/5 ring-inset' : 'text-slate-400 hover:bg-slate-800 hover:text-slate-200'" :aria-current="page === nav.id ? 'page' : undefined" @click="navigate(nav.id)">
@@ -101,7 +101,7 @@ onMounted(load)
           <section class="rounded-xl border border-slate-200 bg-white shadow-xs"><h2 class="border-b border-slate-100 px-5 py-4 text-sm font-semibold">适用边界与模型假设</h2><ul class="divide-y divide-slate-100 px-5"><li v-for="assumption in state.report.metadata.assumptions" :key="assumption" class="py-3 text-xs leading-6 text-slate-500">{{ assumption }}</li></ul></section>
         </template>
       </div>
-      <footer class="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-slate-200/80 pt-4 text-[10px] text-slate-400 print:hidden"><span>澄光光电 · EDFA 制造示例 / 全部数据为模拟</span><span class="flex flex-wrap items-center gap-3"><span class="inline-flex items-center gap-1.5"><CodeXml :size="12" aria-hidden="true" />Vue · TypeScript · Tailwind CSS</span><template v-if="state"><span class="text-slate-300">|</span><StatusBadge :value="state.report.metadata.planning_status" /></template></span></footer>
+      <footer class="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-slate-200/80 pt-4 text-[10px] text-slate-400 print:hidden"><span>A-NET · EDFA 制造示例 / 全部数据为模拟</span><span class="flex flex-wrap items-center gap-3"><span class="inline-flex items-center gap-1.5"><CodeXml :size="12" aria-hidden="true" />Vue · TypeScript · Tailwind CSS</span><template v-if="state"><span class="text-slate-300">|</span><StatusBadge :value="state.report.metadata.planning_status" /></template></span></footer>
     </main>
   </div>
 </template>
