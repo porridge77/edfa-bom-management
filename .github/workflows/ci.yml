@@ -1,0 +1,41 @@
+name: Validate BOM project
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.11'
+      - name: Install pnpm
+        run: npm install --global pnpm@11.25.0
+      - name: Install frontend dependencies
+        run: pnpm --dir frontend install --frozen-lockfile
+      - name: Frontend tests
+        run: pnpm --dir frontend test
+      - name: TypeScript check and production build
+        run: pnpm --dir frontend build
+      - name: Backend and report tests
+        run: python -m unittest discover -s tests -v
+      - name: Generate and reconcile demo results
+        run: |
+          python main.py check
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          report = json.loads(Path('reports/report.json').read_text(encoding='utf-8'))
+          expected = {'structure_errors': 5, 'version_conflicts': 7, 'net_shortages': 7, 'pending_approvals': 3}
+          assert all(report['summary'][key] == value for key, value in expected.items()), report['summary']
+          assert report['summary']['planned_orders'] == 2 and report['summary']['blocked_orders'] == 2
+          PY

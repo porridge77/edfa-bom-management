@@ -1,0 +1,212 @@
+[
+  {
+    "lot_id": "LOT-EDFA-20-01",
+    "material_id": "EDFA-20",
+    "revision": "B",
+    "quantity": 3,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-OPT-20-01",
+    "material_id": "OPT-20",
+    "revision": "A",
+    "quantity": 5,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-CTRL-01",
+    "material_id": "CTRL",
+    "revision": "A",
+    "quantity": 8,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-PUMP-300-01",
+    "material_id": "PUMP-300",
+    "revision": "A",
+    "quantity": 25,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-PUMP-500-01",
+    "material_id": "PUMP-500",
+    "revision": "A",
+    "quantity": 8,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-EDF-01",
+    "material_id": "EDF",
+    "revision": "A",
+    "quantity": 260,
+    "uom": "M",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-WDM-01",
+    "material_id": "WDM",
+    "revision": "A",
+    "quantity": 55,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-ISO-01",
+    "material_id": "ISO",
+    "revision": "A",
+    "quantity": 110,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-TAP-01",
+    "material_id": "TAP",
+    "revision": "A",
+    "quantity": 120,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-PD-01",
+    "material_id": "PD",
+    "revision": "A",
+    "quantity": 100,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-PCB-01",
+    "material_id": "PCB",
+    "revision": "A",
+    "quantity": 50,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-MCU-01",
+    "material_id": "MCU",
+    "revision": "A",
+    "quantity": 38,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-DRIVER-01",
+    "material_id": "DRIVER",
+    "revision": "A",
+    "quantity": 70,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-PSU-01",
+    "material_id": "PSU",
+    "revision": "A",
+    "quantity": 60,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-CASE-01",
+    "material_id": "CASE",
+    "revision": "A",
+    "quantity": 80,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-PATCH-01",
+    "material_id": "PATCH",
+    "revision": "A",
+    "quantity": 160,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-LABEL-01",
+    "material_id": "LABEL",
+    "revision": "A",
+    "quantity": 100,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-GLUE-01",
+    "material_id": "GLUE",
+    "revision": "A",
+    "quantity": 200,
+    "uom": "G",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-PUMP-500-Q",
+    "material_id": "PUMP-500",
+    "revision": "A",
+    "quantity": 10,
+    "uom": "EA",
+    "status": "QUALITY_HOLD",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-MCU-OLD",
+    "material_id": "MCU",
+    "revision": "OLD",
+    "quantity": 10,
+    "uom": "EA",
+    "status": "AVAILABLE",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  },
+  {
+    "lot_id": "LOT-WDM-BLOCK",
+    "material_id": "WDM",
+    "revision": "A",
+    "quantity": 5,
+    "uom": "EA",
+    "status": "BLOCKED",
+    "warehouse": "原料及半成品库",
+    "received_date": "2026-12-01"
+  }
+]

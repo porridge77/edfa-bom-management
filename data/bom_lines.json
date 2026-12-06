@@ -1,0 +1,362 @@
+[
+  {
+    "line_id": "B20-B-010",
+    "bom_id": "B20-B",
+    "position": 10,
+    "component_id": "OPT-20",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B20-B-020",
+    "bom_id": "B20-B",
+    "position": 20,
+    "component_id": "CTRL",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B20-B-030",
+    "bom_id": "B20-B",
+    "position": 30,
+    "component_id": "PSU",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B20-B-040",
+    "bom_id": "B20-B",
+    "position": 40,
+    "component_id": "CASE",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B20-B-050",
+    "bom_id": "B20-B",
+    "position": 50,
+    "component_id": "PATCH",
+    "component_revision": "A",
+    "qty_per": 2,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B20-B-060",
+    "bom_id": "B20-B",
+    "position": 60,
+    "component_id": "LABEL",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B23-A-010",
+    "bom_id": "B23-A",
+    "position": 10,
+    "component_id": "OPT-23",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B23-A-020",
+    "bom_id": "B23-A",
+    "position": 20,
+    "component_id": "CTRL",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B23-A-030",
+    "bom_id": "B23-A",
+    "position": 30,
+    "component_id": "PSU",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B23-A-040",
+    "bom_id": "B23-A",
+    "position": 40,
+    "component_id": "CASE",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B23-A-050",
+    "bom_id": "B23-A",
+    "position": 50,
+    "component_id": "PATCH",
+    "component_revision": "A",
+    "qty_per": 2,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B23-A-060",
+    "bom_id": "B23-A",
+    "position": 60,
+    "component_id": "LABEL",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "BO20-A-010",
+    "bom_id": "BO20-A",
+    "position": 10,
+    "component_id": "PUMP-300",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "BO20-A-020",
+    "bom_id": "BO20-A",
+    "position": 20,
+    "component_id": "EDF",
+    "component_revision": "A",
+    "qty_per": 6,
+    "uom": "M",
+    "scrap_rate": 0.02
+  },
+  {
+    "line_id": "BO20-A-030",
+    "bom_id": "BO20-A",
+    "position": 30,
+    "component_id": "WDM",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "BO20-A-040",
+    "bom_id": "BO20-A",
+    "position": 40,
+    "component_id": "ISO",
+    "component_revision": "A",
+    "qty_per": 2,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "BO20-A-050",
+    "bom_id": "BO20-A",
+    "position": 50,
+    "component_id": "TAP",
+    "component_revision": "A",
+    "qty_per": 2,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "BO20-A-060",
+    "bom_id": "BO20-A",
+    "position": 60,
+    "component_id": "GLUE",
+    "component_revision": "A",
+    "qty_per": 1.5,
+    "uom": "G",
+    "scrap_rate": 0.05
+  },
+  {
+    "line_id": "BO23-A-010",
+    "bom_id": "BO23-A",
+    "position": 10,
+    "component_id": "PUMP-500",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "BO23-A-020",
+    "bom_id": "BO23-A",
+    "position": 20,
+    "component_id": "EDF",
+    "component_revision": "A",
+    "qty_per": 8,
+    "uom": "M",
+    "scrap_rate": 0.02
+  },
+  {
+    "line_id": "BO23-A-030",
+    "bom_id": "BO23-A",
+    "position": 30,
+    "component_id": "WDM",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "BO23-A-040",
+    "bom_id": "BO23-A",
+    "position": 40,
+    "component_id": "ISO",
+    "component_revision": "A",
+    "qty_per": 2,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "BO23-A-050",
+    "bom_id": "BO23-A",
+    "position": 50,
+    "component_id": "TAP",
+    "component_revision": "A",
+    "qty_per": 2,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "BO23-A-060",
+    "bom_id": "BO23-A",
+    "position": 60,
+    "component_id": "GLUE",
+    "component_revision": "A",
+    "qty_per": 1.5,
+    "uom": "G",
+    "scrap_rate": 0.05
+  },
+  {
+    "line_id": "BC-A-010",
+    "bom_id": "BC-A",
+    "position": 10,
+    "component_id": "PCB",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "BC-A-020",
+    "bom_id": "BC-A",
+    "position": 20,
+    "component_id": "MCU",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "BC-A-030",
+    "bom_id": "BC-A",
+    "position": 30,
+    "component_id": "DRIVER",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "BC-A-040",
+    "bom_id": "BC-A",
+    "position": 40,
+    "component_id": "PD",
+    "component_revision": "A",
+    "qty_per": 2,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B20-C-DRAFT-010",
+    "bom_id": "B20-C-DRAFT",
+    "position": 10,
+    "component_id": "EDFA-20",
+    "component_revision": "C",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B20-C-DRAFT-020",
+    "bom_id": "B20-C-DRAFT",
+    "position": 20,
+    "component_id": "UNKNOWN",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B20-C-DRAFT-030",
+    "bom_id": "B20-C-DRAFT",
+    "position": 30,
+    "component_id": "PUMP-300",
+    "component_revision": "Z",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B20-C-DRAFT-030-DUP",
+    "bom_id": "B20-C-DRAFT",
+    "position": 30,
+    "component_id": "WDM",
+    "component_revision": "A",
+    "qty_per": 0,
+    "uom": "M",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B20-C-DRAFT-040",
+    "bom_id": "B20-C-DRAFT",
+    "position": 40,
+    "component_id": "THERM",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B23-B-01-010",
+    "bom_id": "B23-B-01",
+    "position": 10,
+    "component_id": "OPT-23",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B23-B-02-010",
+    "bom_id": "B23-B-02",
+    "position": 10,
+    "component_id": "OPT-23",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  },
+  {
+    "line_id": "B-NOT-FOUND-010",
+    "bom_id": "B-NOT-FOUND",
+    "position": 10,
+    "component_id": "ISO",
+    "component_revision": "A",
+    "qty_per": 1,
+    "uom": "EA",
+    "scrap_rate": 0
+  }
+]

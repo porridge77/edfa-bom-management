@@ -1,0 +1,17 @@
+[
+  {"id":"S001","category":"structure_errors","severity":"ERROR","name":"主键与必填字段","description":"所有数据表主键唯一；必填字段、枚举、数值及日期必须有效。模式错误时阻止全部缺料计算。"},
+  {"id":"S002","category":"structure_errors","severity":"ERROR","name":"BOM引用完整","description":"BOM父件、子件及行所属BOM必须存在；父件必须为自制件。"},
+  {"id":"S003","category":"structure_errors","severity":"ERROR","name":"用量与单位","description":"单耗必须大于0，损耗率在[0,1)，行单位须等于主数据单位；EA数量必须为整数。"},
+  {"id":"S004","category":"structure_errors","severity":"ERROR","name":"位号唯一","description":"同一BOM内position不得重复；同一子件允许不同位号，不静默去重。"},
+  {"id":"S005","category":"structure_errors","severity":"ERROR","name":"BOM无环","description":"按父件/版本到子件/版本检查自引用与间接循环，包括草稿BOM。"},
+  {"id":"S006","category":"structure_errors","severity":"ERROR","name":"自制件结构完整","description":"BOM不能为空；所需自制件在需求日必须存在唯一、已发布且有效的BOM。"},
+  {"id":"S007","category":"structure_errors","severity":"ERROR","name":"供应与预留一致","description":"库存、预留及采购引用须有效，单位一致，采购已收与取消量不得超订购；超额预留的整批库存禁用。"},
+  {"id":"V001","category":"version_conflicts","severity":"ERROR","name":"发布区间冲突","description":"同一父件同一版本的已发布BOM生效区间不得重叠；区间含首尾日期。"},
+  {"id":"V002","category":"version_conflicts","severity":"ERROR","name":"组件版本准入","description":"已发布BOM父件、组件及工单指定版本必须在物料已发布版本清单内，物料状态必须为ACTIVE。"},
+  {"id":"V003","category":"version_conflicts","severity":"ERROR","name":"需求日唯一有效版本","description":"工单严格按指定版本及需求日选BOM；草稿、失效和多候选均阻止该工单展开。"},
+  {"id":"V004","category":"version_conflicts","severity":"WARNING","name":"供应版本隔离","description":"未准入的库存或采购版本不得用于抵扣需求。"},
+  {"id":"N001","category":"net_shortages","severity":"WARNING","name":"逐工单分时净需求","description":"工单按优先级、交期、编号排序；先使用本工单预留，再共享库存、再按期确认在途；自制件净额才展开。"},
+  {"id":"N002","category":"net_shortages","severity":"WARNING","name":"供应资格与保护","description":"扣除他单预留和一次性安全库存；排除质检、冻结、未审批、取消、过期未收及晚到采购；不跨版本替代。"},
+  {"id":"A001","category":"pending_approvals","severity":"WARNING","name":"审批台账","description":"输出所有PENDING记录，并按固定快照日标记逾期。"},
+  {"id":"A002","category":"pending_approvals","severity":"WARNING","name":"审批覆盖","description":"草稿BOM、待准入物料和待审批采购必须有对应待审批记录；缺失时生成待补提审批项。"}
+]

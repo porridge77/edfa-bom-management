@@ -1,0 +1,37 @@
+[
+  {
+    "allocation_id": "AL-001",
+    "lot_id": "LOT-PUMP-300-01",
+    "order_id": "EXT-001",
+    "quantity": 5,
+    "status": "ACTIVE"
+  },
+  {
+    "allocation_id": "AL-002",
+    "lot_id": "LOT-MCU-01",
+    "order_id": "EXT-001",
+    "quantity": 6,
+    "status": "ACTIVE"
+  },
+  {
+    "allocation_id": "AL-003",
+    "lot_id": "LOT-ISO-01",
+    "order_id": "WO-002",
+    "quantity": 8,
+    "status": "ACTIVE"
+  },
+  {
+    "allocation_id": "AL-004",
+    "lot_id": "LOT-PSU-01",
+    "order_id": "EXT-001",
+    "quantity": 4,
+    "status": "ACTIVE"
+  },
+  {
+    "allocation_id": "AL-005",
+    "lot_id": "LOT-WDM-01",
+    "order_id": "EXT-002",
+    "quantity": 10,
+    "status": "RELEASED"
+  }
+]

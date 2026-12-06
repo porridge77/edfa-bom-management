@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+reports/*.tmp
+frontend/node_modules/
+frontend/coverage/
+web/
+reports/*
+!reports/.gitkeep
+*.log
+.env
+.env.*

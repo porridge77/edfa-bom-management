@@ -1,0 +1,42 @@
+[
+  {
+    "approval_id": "APR-001",
+    "entity_type": "BOM",
+    "entity_id": "B20-C-DRAFT",
+    "status": "PENDING",
+    "owner": "工艺主管",
+    "submitted_date": "2026-12-02",
+    "due_date": "2026-12-05",
+    "reason": "20dBm产品C版工程变更，需先修复结构与物料版本"
+  },
+  {
+    "approval_id": "APR-002",
+    "entity_type": "MATERIAL",
+    "entity_id": "THERM",
+    "status": "PENDING",
+    "owner": "质量主管",
+    "submitted_date": "2026-12-03",
+    "due_date": "2026-12-09",
+    "reason": "新增温度传感器供应商准入"
+  },
+  {
+    "approval_id": "APR-003",
+    "entity_type": "PO",
+    "entity_id": "PO-005-10",
+    "status": "PENDING",
+    "owner": "采购经理",
+    "submitted_date": "2026-12-04",
+    "due_date": "2026-12-08",
+    "reason": "WDM追加采购预算审批"
+  },
+  {
+    "approval_id": "APR-004",
+    "entity_type": "BOM",
+    "entity_id": "B20-B",
+    "status": "APPROVED",
+    "owner": "工艺主管",
+    "submitted_date": "2026-11-01",
+    "due_date": "2026-11-05",
+    "reason": "B版已完成审批"
+  }
+]

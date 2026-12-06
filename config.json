@@ -1,0 +1,8 @@
+{
+  "as_of_date": "2026-12-06",
+  "company": "澄光光电（虚构 EDFA 制造企业）",
+  "rule_version": "EDFA-1.0",
+  "quantity_precision": 6,
+  "allocation_policy": "PRIORITY_THEN_DUE_DATE",
+  "description": "全部为模拟数据。日期基准固定；更换快照时由使用者修改 as_of_date。"
+}

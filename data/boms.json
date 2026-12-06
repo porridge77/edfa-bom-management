@@ -1,0 +1,82 @@
+[
+  {
+    "bom_id": "B20-B",
+    "material_id": "EDFA-20",
+    "revision": "B",
+    "status": "RELEASED",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "owner": "工艺工程组",
+    "approval_id": null
+  },
+  {
+    "bom_id": "B23-A",
+    "material_id": "EDFA-23",
+    "revision": "A",
+    "status": "RELEASED",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "owner": "工艺工程组",
+    "approval_id": null
+  },
+  {
+    "bom_id": "BO20-A",
+    "material_id": "OPT-20",
+    "revision": "A",
+    "status": "RELEASED",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "owner": "工艺工程组",
+    "approval_id": null
+  },
+  {
+    "bom_id": "BO23-A",
+    "material_id": "OPT-23",
+    "revision": "A",
+    "status": "RELEASED",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "owner": "工艺工程组",
+    "approval_id": null
+  },
+  {
+    "bom_id": "BC-A",
+    "material_id": "CTRL",
+    "revision": "A",
+    "status": "RELEASED",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "owner": "工艺工程组",
+    "approval_id": null
+  },
+  {
+    "bom_id": "B20-C-DRAFT",
+    "material_id": "EDFA-20",
+    "revision": "C",
+    "status": "DRAFT",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "owner": "工艺工程组",
+    "approval_id": "APR-001"
+  },
+  {
+    "bom_id": "B23-B-01",
+    "material_id": "EDFA-23",
+    "revision": "B",
+    "status": "RELEASED",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "owner": "工艺工程组",
+    "approval_id": null
+  },
+  {
+    "bom_id": "B23-B-02",
+    "material_id": "EDFA-23",
+    "revision": "B",
+    "status": "RELEASED",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "owner": "工艺工程组",
+    "approval_id": null
+  }
+]

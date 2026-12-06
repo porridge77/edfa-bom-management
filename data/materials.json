@@ -1,0 +1,297 @@
+[
+  {
+    "material_id": "EDFA-20",
+    "name": "C波段20dBm单通道掺铒光纤放大器",
+    "category": "成品",
+    "uom": "EA",
+    "make_buy": "MAKE",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "B"
+    ],
+    "safety_stock_qty": 0,
+    "lead_time_days": 14,
+    "supplier": "自制"
+  },
+  {
+    "material_id": "EDFA-23",
+    "name": "C波段23dBm高功率掺铒光纤放大器",
+    "category": "成品",
+    "uom": "EA",
+    "make_buy": "MAKE",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A",
+      "B"
+    ],
+    "safety_stock_qty": 0,
+    "lead_time_days": 14,
+    "supplier": "自制"
+  },
+  {
+    "material_id": "OPT-20",
+    "name": "20dBm光路组件",
+    "category": "半成品",
+    "uom": "EA",
+    "make_buy": "MAKE",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 0,
+    "lead_time_days": 14,
+    "supplier": "自制"
+  },
+  {
+    "material_id": "OPT-23",
+    "name": "23dBm光路组件",
+    "category": "半成品",
+    "uom": "EA",
+    "make_buy": "MAKE",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 0,
+    "lead_time_days": 14,
+    "supplier": "自制"
+  },
+  {
+    "material_id": "CTRL",
+    "name": "泵浦控制板组件",
+    "category": "半成品",
+    "uom": "EA",
+    "make_buy": "MAKE",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 0,
+    "lead_time_days": 14,
+    "supplier": "自制"
+  },
+  {
+    "material_id": "PUMP-300",
+    "name": "980nm 300mW泵浦激光器",
+    "category": "光学器件",
+    "uom": "EA",
+    "make_buy": "BUY",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 2,
+    "lead_time_days": 35,
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "material_id": "PUMP-500",
+    "name": "980nm 500mW泵浦激光器",
+    "category": "光学器件",
+    "uom": "EA",
+    "make_buy": "BUY",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 1,
+    "lead_time_days": 42,
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "material_id": "EDF",
+    "name": "掺铒光纤",
+    "category": "光纤",
+    "uom": "M",
+    "make_buy": "BUY",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 5,
+    "lead_time_days": 14,
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "material_id": "WDM",
+    "name": "980/1550nm波分复用器",
+    "category": "光学器件",
+    "uom": "EA",
+    "make_buy": "BUY",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 2,
+    "lead_time_days": 14,
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "material_id": "ISO",
+    "name": "1550nm光隔离器",
+    "category": "光学器件",
+    "uom": "EA",
+    "make_buy": "BUY",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 2,
+    "lead_time_days": 14,
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "material_id": "TAP",
+    "name": "99:1分光监测耦合器",
+    "category": "光学器件",
+    "uom": "EA",
+    "make_buy": "BUY",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 0,
+    "lead_time_days": 14,
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "material_id": "PD",
+    "name": "InGaAs监测光电二极管",
+    "category": "电子器件",
+    "uom": "EA",
+    "make_buy": "BUY",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 0,
+    "lead_time_days": 14,
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "material_id": "PCB",
+    "name": "控制板空板",
+    "category": "电子器件",
+    "uom": "EA",
+    "make_buy": "BUY",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 0,
+    "lead_time_days": 14,
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "material_id": "MCU",
+    "name": "泵浦控制MCU",
+    "category": "电子器件",
+    "uom": "EA",
+    "make_buy": "BUY",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 2,
+    "lead_time_days": 14,
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "material_id": "DRIVER",
+    "name": "低噪声泵浦驱动芯片",
+    "category": "电子器件",
+    "uom": "EA",
+    "make_buy": "BUY",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 0,
+    "lead_time_days": 14,
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "material_id": "PSU",
+    "name": "12V电源模块",
+    "category": "电源",
+    "uom": "EA",
+    "make_buy": "BUY",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 0,
+    "lead_time_days": 14,
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "material_id": "CASE",
+    "name": "铝合金机壳",
+    "category": "结构件",
+    "uom": "EA",
+    "make_buy": "BUY",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 0,
+    "lead_time_days": 14,
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "material_id": "PATCH",
+    "name": "LC/APC光纤跳线",
+    "category": "光纤",
+    "uom": "EA",
+    "make_buy": "BUY",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 0,
+    "lead_time_days": 14,
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "material_id": "LABEL",
+    "name": "序列号铭牌",
+    "category": "辅料",
+    "uom": "EA",
+    "make_buy": "BUY",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 0,
+    "lead_time_days": 14,
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "material_id": "GLUE",
+    "name": "光学封装胶",
+    "category": "辅料",
+    "uom": "G",
+    "make_buy": "BUY",
+    "status": "ACTIVE",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 0,
+    "lead_time_days": 14,
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "material_id": "THERM",
+    "name": "温度传感器（待准入）",
+    "category": "电子器件",
+    "uom": "EA",
+    "make_buy": "BUY",
+    "status": "PENDING",
+    "released_revisions": [
+      "A"
+    ],
+    "safety_stock_qty": 0,
+    "lead_time_days": 14,
+    "supplier": "模拟供应商-光电"
+  }
+]

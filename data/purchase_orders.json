@@ -1,0 +1,98 @@
+[
+  {
+    "po_line_id": "PO-001-10",
+    "material_id": "PUMP-300",
+    "revision": "A",
+    "ordered_qty": 12,
+    "received_qty": 2,
+    "cancelled_qty": 0,
+    "expected_date": "2026-12-12",
+    "status": "CONFIRMED",
+    "uom": "EA",
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "po_line_id": "PO-002-10",
+    "material_id": "PUMP-500",
+    "revision": "A",
+    "ordered_qty": 20,
+    "received_qty": 0,
+    "cancelled_qty": 0,
+    "expected_date": "2026-12-22",
+    "status": "CONFIRMED",
+    "uom": "EA",
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "po_line_id": "PO-003-10",
+    "material_id": "EDF",
+    "revision": "A",
+    "ordered_qty": 180,
+    "received_qty": 0,
+    "cancelled_qty": 0,
+    "expected_date": "2026-12-16",
+    "status": "CONFIRMED",
+    "uom": "M",
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "po_line_id": "PO-004-10",
+    "material_id": "MCU",
+    "revision": "A",
+    "ordered_qty": 20,
+    "received_qty": 0,
+    "cancelled_qty": 0,
+    "expected_date": "2026-12-14",
+    "status": "CONFIRMED",
+    "uom": "EA",
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "po_line_id": "PO-005-10",
+    "material_id": "WDM",
+    "revision": "A",
+    "ordered_qty": 15,
+    "received_qty": 0,
+    "cancelled_qty": 0,
+    "expected_date": "2026-12-10",
+    "status": "PENDING_APPROVAL",
+    "uom": "EA",
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "po_line_id": "PO-006-10",
+    "material_id": "ISO",
+    "revision": "A",
+    "ordered_qty": 30,
+    "received_qty": 0,
+    "cancelled_qty": 0,
+    "expected_date": "2026-12-11",
+    "status": "CONFIRMED",
+    "uom": "EA",
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "po_line_id": "PO-007-10",
+    "material_id": "PUMP-300",
+    "revision": "A",
+    "ordered_qty": 6,
+    "received_qty": 0,
+    "cancelled_qty": 0,
+    "expected_date": "2026-12-04",
+    "status": "CONFIRMED",
+    "uom": "EA",
+    "supplier": "模拟供应商-光电"
+  },
+  {
+    "po_line_id": "PO-008-10",
+    "material_id": "PCB",
+    "revision": "A",
+    "ordered_qty": 20,
+    "received_qty": 0,
+    "cancelled_qty": 0,
+    "expected_date": "2026-12-10",
+    "status": "CANCELLED",
+    "uom": "EA",
+    "supplier": "模拟供应商-光电"
+  }
+]

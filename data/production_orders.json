@@ -1,0 +1,42 @@
+[
+  {
+    "order_id": "WO-001",
+    "material_id": "EDFA-20",
+    "revision": "B",
+    "quantity": 40,
+    "due_date": "2026-12-15",
+    "priority": 1,
+    "status": "RELEASED",
+    "customer": "模拟通信客户甲"
+  },
+  {
+    "order_id": "WO-002",
+    "material_id": "EDFA-23",
+    "revision": "A",
+    "quantity": 25,
+    "due_date": "2026-12-18",
+    "priority": 2,
+    "status": "RELEASED",
+    "customer": "模拟通信客户乙"
+  },
+  {
+    "order_id": "WO-003",
+    "material_id": "EDFA-20",
+    "revision": "C",
+    "quantity": 10,
+    "due_date": "2026-12-20",
+    "priority": 3,
+    "status": "RELEASED",
+    "customer": "模拟研发试产"
+  },
+  {
+    "order_id": "WO-004",
+    "material_id": "EDFA-23",
+    "revision": "B",
+    "quantity": 8,
+    "due_date": "2026-12-21",
+    "priority": 4,
+    "status": "RELEASED",
+    "customer": "模拟升级订单"
+  }
+]
